@@ -15,7 +15,7 @@ A 2D platforming game developed in Unity for Grand Valley State University's CIS
 
 ## Gameplay & Level Scope
 - **Objective (Level 1):** Collect all coins to complete the level, tracking progress with the counter at the bottom of the screen.
-- **Level Availability:** Only Level 1 is included (there is no Level 2).
+- **Level Availability:** Only Level 1 is included (there is no Level 2 or beyond).
 
 ## Documentation
 - **Final SRS:** [`docs/software_requirements_specification_final.md`](docs/software_requirements_specification_final.md)
